@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sstex.yuvathy.in/sitemap.xml

@@ -659,6 +659,8 @@
   padding-inline: 0;
 }
 
+.login-content .login-home { color: var(--ink); text-decoration: none; }
+
 .login-card {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);

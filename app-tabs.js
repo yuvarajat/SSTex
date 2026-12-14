@@ -33,6 +33,7 @@ for (const { label, href } of tabs) {
 const signOut = document.createElement("button");
 signOut.id = "signOut";
 signOut.type = "button";
+signOut.disabled = true;
 signOut.className = "button sign-out";
 signOut.textContent = "Sign out";
 layout.append(brand, tabList, signOut);

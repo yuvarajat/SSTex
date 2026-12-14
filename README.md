@@ -1,6 +1,6 @@
 # SS Tex Invoice
 
-The app runs as static HTML, CSS, and JavaScript. Firebase Authentication and Realtime Database provide sign-in, invoice history, and the customer and service catalog.
+The public SS Tex homepage is `index.html`, with the work catalogue at `ring-frame-services.html`. The public pages are listed in `sitemap.xml`. The invoice workspace starts at `login.html` and runs as static HTML, CSS, and JavaScript. Firebase Authentication and Realtime Database provide sign-in, invoice history, and the customer and service catalog.
 
 ## Connect Firebase
 

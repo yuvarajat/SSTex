@@ -35,14 +35,14 @@ export async function requireAccount() {
   await firebase.auth.authStateReady();
   const user = firebase.auth.currentUser;
   if (!user) {
-    location.replace("index.html");
+    location.replace("login.html");
     return;
   }
 
   firebase.auth.onAuthStateChanged((currentUser) => {
     if (currentUser?.uid !== user.uid) {
       document.querySelector("[data-private]").hidden = true;
-      location.replace("index.html");
+      location.replace("login.html");
     }
   });
   window.addEventListener("pageshow", (event) => {
@@ -58,6 +58,7 @@ export async function requireAccount() {
       status.hidden = false;
     }
   });
+  if (signOutButton) signOutButton.disabled = false;
   return { ...firebase, user };
 }
 
